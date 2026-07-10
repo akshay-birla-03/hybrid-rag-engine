@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the powerhouse of the cell?",
+    "relevant_doc_ids": ["cell-biology"],
+    "reference_answer": "The mitochondria is the powerhouse of the cell."
+  },
+  {
+    "question": "What architecture relies entirely on self-attention?",
+    "relevant_doc_ids": ["transformers"],
+    "reference_answer": "The Transformer relies entirely on self-attention mechanisms."
+  },
+  {
+    "question": "How does BM25 rank documents?",
+    "relevant_doc_ids": ["bm25"],
+    "reference_answer": "BM25 ranks documents using term frequency and inverse document frequency with length normalization."
+  },
+  {
+    "question": "How does retrieval augmented generation reduce hallucination?",
+    "relevant_doc_ids": ["rag"],
+    "reference_answer": "RAG reduces hallucination by grounding answers in an external knowledge source."
+  },
+  {
+    "question": "What gas does photosynthesis release?",
+    "relevant_doc_ids": ["photosynthesis"],
+    "reference_answer": "Photosynthesis releases oxygen as a byproduct."
+  },
+  {
+    "question": "What controls the step size in gradient descent?",
+    "relevant_doc_ids": ["gradient-descent"],
+    "reference_answer": "The learning rate controls the size of each step in gradient descent."
+  },
+  {
+    "question": "How does reciprocal rank fusion combine ranked lists?",
+    "relevant_doc_ids": ["reciprocal-rank-fusion"],
+    "reference_answer": "Reciprocal rank fusion scores each document by summing one over a constant plus its rank in each list."
+  },
+  {
+    "question": "What index structures do vector databases use for nearest neighbor search?",
+    "relevant_doc_ids": ["vector-databases"],
+    "reference_answer": "Vector databases use HNSW graphs and inverted file indexes with product quantization."
+  }
+]
