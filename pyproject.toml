@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-rag-engine"
+version = "0.1.0"
+description = "Hybrid (BM25 + dense) Retrieval-Augmented Generation engine with a rigorous evaluation harness."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Akshay GC" }]
+keywords = ["rag", "retrieval", "bm25", "embeddings", "llm", "nlp", "information-retrieval"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.23",
+    "fastapi>=0.104",
+    "uvicorn>=0.24",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dense = ["sentence-transformers>=2.2"]
+openai = ["openai>=1.0"]
+dev = ["pytest>=7.4", "httpx>=0.24", "ruff>=0.1"]
+
+[project.scripts]
+hybrid-rag = "hybrid_rag.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/OWNER/hybrid-rag-engine"
+Repository = "https://github.com/OWNER/hybrid-rag-engine"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
