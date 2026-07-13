@@ -32,8 +32,8 @@ dev = ["pytest>=7.4", "httpx>=0.24", "ruff>=0.1"]
 hybrid-rag = "hybrid_rag.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/OWNER/hybrid-rag-engine"
-Repository = "https://github.com/OWNER/hybrid-rag-engine"
+Homepage = "https://github.com/akshay-birla-03/hybrid-rag-engine"
+Repository = "https://github.com/akshay-birla-03/hybrid-rag-engine"
 
 [tool.setuptools.packages.find]
 where = ["src"]
