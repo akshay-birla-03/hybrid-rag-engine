@@ -2,6 +2,8 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akshay-birla-03/hybrid-rag-engine/blob/main/notebooks/Run_in_Colab.ipynb)
 
+![Hybrid BM25 + dense retrieval with RRF fusion](docs/images/hero.png)
+
 [![CI](https://github.com/akshay-birla-03/hybrid-rag-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/akshay-birla-03/hybrid-rag-engine/actions/workflows/ci.yml)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
